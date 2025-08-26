@@ -1,5 +1,5 @@
-import React from 'react';
-import { Text, Pressable, StyleSheet } from 'react-native';
+import { Link } from 'react-router-native';
+import { Text, StyleSheet } from 'react-native';
 import theme from '../theme';
 
 const styles = StyleSheet.create({
@@ -13,11 +13,11 @@ const styles = StyleSheet.create({
   },
 });
 
-const AppBarTab = ({ title, onPress }) => {
+const AppBarTab = ({ title, to }) => {
   return (
-    <Pressable style={styles.tab} onPress={onPress}>
+    <Link to={to} style={styles.tab}>
       <Text style={styles.text}>{title}</Text>
-    </Pressable>
+    </Link>
   );
 };
 
