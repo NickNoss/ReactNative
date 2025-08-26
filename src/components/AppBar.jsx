@@ -1,4 +1,4 @@
-import { View, StyleSheet } from 'react-native';
+import { View, StyleSheet, ScrollView } from 'react-native';
 import Constants from 'expo-constants';
 import AppBarTab from './AppBarTab';
 import theme from '../theme';
@@ -22,8 +22,14 @@ const styles = StyleSheet.create({
 const AppBar = () => {
   return (
     <View style={styles.container}>
-      <AppBarTab title="Repositories" to="/" />
-      <AppBarTab title="Sign in" to="/signin" />
+      <ScrollView 
+        horizontal 
+        contentContainerStyle={styles.scroll}
+        showsHorizontalScrollIndicator={false}
+      >
+        <AppBarTab title="Repositories" />
+        <AppBarTab title="Sign In" />
+      </ScrollView>
     </View>
   );
 };
