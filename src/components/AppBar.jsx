@@ -26,10 +26,10 @@ const AppBar = () => {
         horizontal 
         contentContainerStyle={styles.scroll}
         showsHorizontalScrollIndicator={false}
-      >
-        <AppBarTab title="Repositories" />
-        <AppBarTab title="Sign In" />
-      </ScrollView>
+    >
+        <AppBarTab title="Repositories" to="/" />
+        <AppBarTab title="Sign In" to="/signin" />
+        </ScrollView>
     </View>
   );
 };
